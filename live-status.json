@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-03 18:59:01 JST",
+  "fetched_at": "2026-12-04 16:07:04 JST",
   "kick": {
-    "is_live": true,
-    "title": "もんじょりが議員に見つかり終了！？ぺにーの件であの配信者が…kimonoさんのとこに俺の暴露！？",
-    "viewers": 5921,
-    "category": "Just Chatting",
+    "is_live": false,
+    "title": "",
+    "viewers": 0,
+    "category": "",
     "thumbnail": "",
-    "followers": 59033,
+    "followers": 59054,
     "username": "pokekamen",
     "avatar": "https://files.kick.com/images/user/58262995/profile_image/conversion/7038312c-d6fd-4ad0-9fad-013412edf605-fullsize.webp",
     "bio": "相談事にのりそれを晒してる配信者！なんでも相談乗ります！",
     "url": "https://kick.com/pokekamen",
     "videos": [
+      {
+        "id": "01a23a7f-8770-7b2a-ab0b-0cfc5726860e",
+        "title": "もんじょりが議員に見つかり終了！？ぺにーの件であの配信者が…kimonoさんのとこに俺の暴露！？",
+        "date": "2026-12-03",
+        "duration": "5:01:48",
+        "category": "Just Chatting",
+        "url": "https://kick.com/pokekamen/videos/01a23a7f-8770-7b2a-ab0b-0cfc5726860e",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a23a7f-8770-7b2a-ab0b-0cfc5726860e/thumbnails/9054000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaaxFNIRkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyM2E3Zi04NzcwLTdiMmEtYWIwYi0wY2ZjNTcyNjg2MGUvdGh1bWJuYWlscwahAGw5MDU0MDAwLmpwZWcZATmBY0dFVFhAD2PVvz74P1MFoIwL2QigyDcqwj0KVZnU43_Xku2QGQT6ThnM7nxq3XVN7eFEksCxeaISaGHGUFniEnJSZRs4Yg"
+      },
       {
         "id": "01a23558-8378-7116-85cb-7ef7e818252c",
         "title": "ひろあき飲酒！？ぺにーの件でやばいのが…配信者が家にくる！！！！！",
@@ -29,32 +38,32 @@
         "category": "Just Chatting",
         "url": "https://kick.com/pokekamen/videos/01a23029-a3c8-7c9a-96ac-19a9e9c03402",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a23029-a3c8-7c9a-96ac-19a9e9c03402/thumbnails/6008000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaaw6P_RkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyMzAyOS1hM2M4LTdjOWEtOTZhYy0xOWE5ZTljMDM0MDIvdGh1bWJuYWlscwahAGw2MDA4MDAwLmpwZWcZATmBY0dFVFhAYsjLfoHTO8JPXcLrD4KGWfIJIidysqQi-ayFmlM_w2k7vWWbDJjHGSdf0Dv7xtGe8Wg45jbxDa9Q09197jLBdQ"
-      },
-      {
-        "id": "01a22b0c-8ec8-7e4f-8042-19f85014678c",
-        "title": "もんじょりがお祓い企画に…ペニー終了！？あの配信者のやばい内容が！",
-        "date": "2026-11-30",
-        "duration": "4:17:51",
-        "category": "Just Chatting",
-        "url": "https://kick.com/pokekamen/videos/01a22b0c-8ec8-7e4f-8042-19f85014678c",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a22b0c-8ec8-7e4f-8042-19f85014678c/thumbnails/7735500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaaw1OWRkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyMmIwYy04ZWM4LTdlNGYtODA0Mi0xOWY4NTAxNDY3OGMvdGh1bWJuYWlscwahAGw3NzM1NTAwLmpwZWcZATmBY0dFVFhAVu2pEkpfLZ_bcIEwZDGuwysegDzRp5pP0vORCuGDbNOvvwnVoUNJ9yfLnlJE8AvPZA-N7ykQoEcPaOgU2UoK_g"
       }
     ],
     "status_ok": true
   },
   "twitcasting": {
-    "is_live": false,
-    "title": "",
+    "is_live": true,
+    "title": "たすけて",
     "viewers": 0,
-    "thumbnail": "",
+    "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image159_1/5a/0f/32390f5a-1.jpg",
     "supporters": "269.0k",
     "level": 80,
     "name": "ポケカメン@配信者",
     "screen_id": "@GC5R5OGIKgV0yvz",
     "avatar": "https://imagegw02.twitcasting.tv/image3s/img-twitcasting.s3-us-west-1.amazonaws.com/99/b7/677f98e98ecde_64.jpg",
     "bio": "YouTube/ツイキャスで動画だして配信してる晒し系歌い手です！！サブ垢→【@8IcoEitHGybnh5V 】インスタグラム→ 【t.co/TynZhRntlP 】ちょこらび🍫🐰【@_Chofficial】DMで炎上や害悪のやばい情報募集してます！",
-    "url": "https://twitcasting.tv/gc5r5ogikgv0yvz",
+    "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/843688326",
     "movies": [
+      {
+        "id": "843688326",
+        "title": "助けて",
+        "date": "2026-12-04 15:11",
+        "duration": "",
+        "views": 0,
+        "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/843688326",
+        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image158_1/86/a9/3249a986-1.jpg"
+      },
       {
         "id": "843590016",
         "title": "緊急",
@@ -72,15 +81,6 @@
         "views": 0,
         "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/843586854",
         "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image157_1/26/1d/32481d26-1.jpg"
-      },
-      {
-        "id": "843544501",
-        "title": "ライフイズストレンジ２",
-        "date": "2026-11-30 19:22",
-        "duration": "2:35:11",
-        "views": 0,
-        "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/843544501",
-        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image159_1/b5/77/324777b5-1.jpg"
       }
     ],
     "status_ok": true
@@ -88,12 +88,12 @@
   "x": {
     "handle": "@GC5R5OGIKgV0yvz",
     "name": "ポケカメン@配信者",
-    "followers": 338091,
-    "avatar": "./assets/poke_avatar_x.jpg",
+    "followers": 336752,
+    "avatar": "https://pbs.twimg.com/profile_images/1876946204531281920/KdaFTVsI_400x400.jpg",
     "banner": "./assets/poke_banner_x.jpg",
-    "bio": "動画だして配信してる晒し系！サブ垢→【@8IcoEitHGybnh5V】相談など暴露はDMまで！インスタでも相談乗ってます→【instagram.com/pokestgram】ポケカメンインフォ垢→【@Pokekamen_info】\n配信してる場所：ツイキャス・kick・YouTube",
+    "bio": "動画だして配信してる晒し系！サブ垢→【@8IcoEitHGybnh5V 】相談など暴露はDMまで！インスタでも相談乗ってます→ 【http://instagram.com/pokestgram 】ポケカメンインフォ垢→【@Pokekamen_info】\n\n配信してる場所\n・ツイキャス\n・kick\n・YouTube",
     "url": "https://x.com/GC5R5OGIKgV0yvz",
-    "status_ok": false
+    "status_ok": true
   },
   "youtube": {
     "channel_url": "https://www.youtube.com/@pokekamen15",
