@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-05 13:17:45 JST",
+  "fetched_at": "2026-12-05 22:31:39 JST",
   "kick": {
     "is_live": false,
     "title": "",
     "viewers": 0,
     "category": "",
     "thumbnail": "",
-    "followers": 59046,
+    "followers": 59048,
     "username": "pokekamen",
     "avatar": "https://files.kick.com/images/user/58262995/profile_image/conversion/7038312c-d6fd-4ad0-9fad-013412edf605-fullsize.webp",
     "bio": "相談事にのりそれを晒してる配信者！なんでも相談乗ります！",
     "url": "https://kick.com/pokekamen",
     "videos": [
+      {
+        "id": "01a244ca-a930-79cc-b9de-dd9f763bfc79",
+        "title": "もんじょりが議員に見つかり終了！？マティアスにカレー食わされました…ちかるどと話してきた！",
+        "date": "2026-12-05",
+        "duration": "3:06:59",
+        "category": "Just Chatting",
+        "url": "https://kick.com/pokekamen/videos/01a244ca-a930-79cc-b9de-dd9f763bfc79",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a244ca-a930-79cc-b9de-dd9f763bfc79/thumbnails/5610500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaaxPU2hkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNDRjYS1hOTMwLTc5Y2MtYjlkZS1kZDlmNzYzYmZjNzkvdGh1bWJuYWlscwahAGw1NjEwNTAwLmpwZWcZATmBY0dFVFhAA-fnSf8t7fNj8Y1Wio1d_OJaIh6TAWYhdNC1ziuYJyTeU_X4AAkdaG2_eqG1hW4aoKx0HmLfbyRV8T4huSBFoQ"
+      },
       {
         "id": "01a23a7f-8770-7b2a-ab0b-0cfc5726860e",
         "title": "もんじょりが議員に見つかり終了！？ぺにーの件であの配信者が…kimonoさんのとこに俺の暴露！？",
@@ -29,32 +38,32 @@
         "category": "Just Chatting",
         "url": "https://kick.com/pokekamen/videos/01a23558-8378-7116-85cb-7ef7e818252c",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a23558-8378-7116-85cb-7ef7e818252c/thumbnails/6687500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaaw_o-BkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyMzU1OC04Mzc4LTcxMTYtODVjYi03ZWY3ZTgxODI1MmMvdGh1bWJuYWlscwahAGw2Njg3NTAwLmpwZWcZATmBY0dFVFhAgvxkb1c1BZ-YYpEevCoFcP_iKtme5lx7qc6SPQBj8gI7qJwvJvCPVa7p48nVQ5RkN2XE7RWywtvNw9WcBYPbgg"
-      },
-      {
-        "id": "01a23029-a3c8-7c9a-96ac-19a9e9c03402",
-        "title": "なんか荒れてる…もんじょりがひろあきと喧嘩！？更にあの配信者の暴露も！？",
-        "date": "2026-12-01",
-        "duration": "3:20:16",
-        "category": "Just Chatting",
-        "url": "https://kick.com/pokekamen/videos/01a23029-a3c8-7c9a-96ac-19a9e9c03402",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a23029-a3c8-7c9a-96ac-19a9e9c03402/thumbnails/6008000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaaw6P_RkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyMzAyOS1hM2M4LTdjOWEtOTZhYy0xOWE5ZTljMDM0MDIvdGh1bWJuYWlscwahAGw2MDA4MDAwLmpwZWcZATmBY0dFVFhAYsjLfoHTO8JPXcLrD4KGWfIJIidysqQi-ayFmlM_w2k7vWWbDJjHGSdf0Dv7xtGe8Wg45jbxDa9Q09197jLBdQ"
       }
     ],
     "status_ok": true
   },
   "twitcasting": {
-    "is_live": false,
-    "title": "",
+    "is_live": true,
+    "title": "ポケカメン@配信者",
     "viewers": 0,
-    "thumbnail": "",
+    "thumbnail": "https://imagegw02.twitcasting.tv/image3s/img-twitcasting.s3-us-west-1.amazonaws.com/99/b7/677f98e98ecde_64.jpg",
     "supporters": "269.0k",
     "level": 80,
     "name": "ポケカメン@配信者",
     "screen_id": "@GC5R5OGIKgV0yvz",
     "avatar": "https://imagegw02.twitcasting.tv/image3s/img-twitcasting.s3-us-west-1.amazonaws.com/99/b7/677f98e98ecde_64.jpg",
     "bio": "YouTube/ツイキャスで動画だして配信してる晒し系歌い手です！！サブ垢→【@8IcoEitHGybnh5V 】インスタグラム→ 【t.co/TynZhRntlP 】ちょこらび🍫🐰【@_Chofficial】DMで炎上や害悪のやばい情報募集してます！",
-    "url": "https://twitcasting.tv/gc5r5ogikgv0yvz",
+    "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/843737235",
     "movies": [
+      {
+        "id": "843737235",
+        "title": "助けて",
+        "date": "2026-12-05 20:20",
+        "duration": "",
+        "views": 0,
+        "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/843737235",
+        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image157_1/93/68/324a6893-1.jpg"
+      },
       {
         "id": "843688326",
         "title": "緊急",
@@ -72,15 +81,6 @@
         "views": 0,
         "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/843590016",
         "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image158_1/80/29/32482980-1.jpg"
-      },
-      {
-        "id": "843586854",
-        "title": "緊急",
-        "date": "2026-12-01 21:33",
-        "duration": "1:00:26",
-        "views": 0,
-        "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/843586854",
-        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image157_1/26/1d/32481d26-1.jpg"
       }
     ],
     "status_ok": true
@@ -88,7 +88,7 @@
   "x": {
     "handle": "@GC5R5OGIKgV0yvz",
     "name": "ポケカメン@配信者",
-    "followers": 336687,
+    "followers": 336627,
     "avatar": "https://pbs.twimg.com/profile_images/1876946204531281920/KdaFTVsI_400x400.jpg",
     "banner": "./assets/poke_banner_x.jpg",
     "bio": "動画だして配信してる晒し系！サブ垢→【@8IcoEitHGybnh5V 】相談など暴露はDMまで！インスタでも相談乗ってます→ 【http://instagram.com/pokestgram 】ポケカメンインフォ垢→【@Pokekamen_info】\n\n配信してる場所\n・ツイキャス\n・kick\n・YouTube",
@@ -98,6 +98,13 @@
   "youtube": {
     "channel_url": "https://www.youtube.com/@pokekamen15",
     "videos": [
+      {
+        "id": "5agdRyY9tUc",
+        "title": "今までありがとうございました。",
+        "published": "2026-12-05",
+        "url": "https://www.youtube.com/watch?v=5agdRyY9tUc",
+        "thumbnail": "https://i.ytimg.com/vi/5agdRyY9tUc/hqdefault.jpg"
+      },
       {
         "id": "LApwWS5_-Cw",
         "title": "【緊急】元教師から●被害を受けた女性から相談が...弁護士そして警察も動きとんでもない事に。",
@@ -111,13 +118,6 @@
         "published": "2026-11-24",
         "url": "https://www.youtube.com/watch?v=0CzbgQQ5GWk",
         "thumbnail": "https://i.ytimg.com/vi/0CzbgQQ5GWk/hqdefault.jpg"
-      },
-      {
-        "id": "T2k_8u1OD-g",
-        "title": "【総集編】これまで支援した全ての害悪を晒します...嘘を吐くクズは許しません。",
-        "published": "2026-11-20",
-        "url": "https://www.youtube.com/watch?v=T2k_8u1OD-g",
-        "thumbnail": "https://i.ytimg.com/vi/T2k_8u1OD-g/hqdefault.jpg"
       }
     ],
     "status_ok": true
