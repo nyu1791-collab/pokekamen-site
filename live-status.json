@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-06 19:55:38 JST",
+  "fetched_at": "2026-12-07 04:07:58 JST",
   "kick": {
     "is_live": false,
     "title": "",
     "viewers": 0,
     "category": "",
     "thumbnail": "",
-    "followers": 59051,
+    "followers": 59049,
     "username": "pokekamen",
     "avatar": "https://files.kick.com/images/user/58262995/profile_image/conversion/7038312c-d6fd-4ad0-9fad-013412edf605-fullsize.webp",
     "bio": "相談事にのりそれを晒してる配信者！なんでも相談乗ります！",
@@ -56,6 +56,15 @@
     "url": "https://twitcasting.tv/gc5r5ogikgv0yvz",
     "movies": [
       {
+        "id": "843775770",
+        "title": "緊急",
+        "date": "2026-12-06 20:05",
+        "duration": "1:14:29",
+        "views": 0,
+        "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/843775770",
+        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image159_1/1a/ff/324aff1a-1.jpg"
+      },
+      {
         "id": "843737235",
         "title": "緊急！",
         "date": "2026-12-05 20:20",
@@ -72,15 +81,6 @@
         "views": 0,
         "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/843688326",
         "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image158_1/86/a9/3249a986-1.jpg"
-      },
-      {
-        "id": "843590016",
-        "title": "緊急",
-        "date": "2026-12-01 22:34",
-        "duration": "49:27",
-        "views": 0,
-        "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/843590016",
-        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image158_1/80/29/32482980-1.jpg"
       }
     ],
     "status_ok": true
@@ -88,16 +88,23 @@
   "x": {
     "handle": "@GC5R5OGIKgV0yvz",
     "name": "ポケカメン@配信者",
-    "followers": 336503,
-    "avatar": "https://pbs.twimg.com/profile_images/1876946204531281920/KdaFTVsI_400x400.jpg",
+    "followers": 338091,
+    "avatar": "./assets/poke_avatar_x.jpg",
     "banner": "./assets/poke_banner_x.jpg",
-    "bio": "動画だして配信してる晒し系！サブ垢→【@8IcoEitHGybnh5V 】相談など暴露はDMまで！インスタでも相談乗ってます→ 【http://instagram.com/pokestgram 】ポケカメンインフォ垢→【@Pokekamen_info】\n\n配信してる場所\n・ツイキャス\n・kick\n・YouTube",
+    "bio": "動画だして配信してる晒し系！サブ垢→【@8IcoEitHGybnh5V】相談など暴露はDMまで！インスタでも相談乗ってます→【instagram.com/pokestgram】ポケカメンインフォ垢→【@Pokekamen_info】\n配信してる場所：ツイキャス・kick・YouTube",
     "url": "https://x.com/GC5R5OGIKgV0yvz",
-    "status_ok": true
+    "status_ok": false
   },
   "youtube": {
     "channel_url": "https://www.youtube.com/@pokekamen15",
     "videos": [
+      {
+        "id": "6BgKacErhWI",
+        "title": "緊急報告",
+        "published": "2026-12-06",
+        "url": "https://www.youtube.com/watch?v=6BgKacErhWI",
+        "thumbnail": "https://i.ytimg.com/vi/6BgKacErhWI/hqdefault.jpg"
+      },
       {
         "id": "5agdRyY9tUc",
         "title": "今までありがとうございました。",
@@ -111,13 +118,6 @@
         "published": "2026-11-28",
         "url": "https://www.youtube.com/watch?v=LApwWS5_-Cw",
         "thumbnail": "https://i.ytimg.com/vi/LApwWS5_-Cw/hqdefault.jpg"
-      },
-      {
-        "id": "0CzbgQQ5GWk",
-        "title": "【緊急】大炎上している”Mrs. GREEN APPLE”について。",
-        "published": "2026-11-24",
-        "url": "https://www.youtube.com/watch?v=0CzbgQQ5GWk",
-        "thumbnail": "https://i.ytimg.com/vi/0CzbgQQ5GWk/hqdefault.jpg"
       }
     ],
     "status_ok": true
