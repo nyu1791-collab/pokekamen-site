@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-08 17:38:15 JST",
+  "fetched_at": "2026-12-09 05:53:31 JST",
   "kick": {
-    "is_live": true,
-    "title": "もんじょりとひろあきが大喧嘩！？横山緑から電話…更にあの配信者の暴露も…！",
-    "viewers": 5180,
-    "category": "Just Chatting",
+    "is_live": false,
+    "title": "",
+    "viewers": 0,
+    "category": "",
     "thumbnail": "",
-    "followers": 59053,
+    "followers": 59055,
     "username": "pokekamen",
     "avatar": "https://files.kick.com/images/user/58262995/profile_image/conversion/7038312c-d6fd-4ad0-9fad-013412edf605-fullsize.webp",
     "bio": "相談事にのりそれを晒してる配信者！なんでも相談乗ります！",
     "url": "https://kick.com/pokekamen",
     "videos": [
+      {
+        "id": "01a2543b-b990-73a2-9861-420a0abdda0d",
+        "title": "もんじょりとひろあきが大喧嘩！？横山緑から電話…更にあの配信者の暴露も…！",
+        "date": "2026-12-08",
+        "duration": "4:24:01",
+        "category": "Just Chatting",
+        "url": "https://kick.com/pokekamen/videos/01a2543b-b990-73a2-9861-420a0abdda0d",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a2543b-b990-73a2-9861-420a0abdda0d/thumbnails/7921500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaaxfa3xkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNTQzYi1iOTkwLTczYTItOTg2MS00MjBhMGFiZGRhMGQvdGh1bWJuYWlscwahAGw3OTIxNTAwLmpwZWcZATmBY0dFVFhAU05k9_PztGzm8zihsveiHppkIJsNwryuqvPkiupyAO2YBhmvT_JJlDl2Dzn9YGri7Pnf8EwCg1oQSf8TUHztvQ"
+      },
       {
         "id": "01a24f18-2c50-71b8-9a88-37f44e233761",
         "title": "もんじょりがひろあきを戦わせる！？更に配信者同士で喧嘩！？まじでやばい事になってる！",
@@ -29,15 +38,6 @@
         "category": "Just Chatting",
         "url": "https://kick.com/pokekamen/videos/01a244ca-a930-79cc-b9de-dd9f763bfc79",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a244ca-a930-79cc-b9de-dd9f763bfc79/thumbnails/5610500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaaxPU2hkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNDRjYS1hOTMwLTc5Y2MtYjlkZS1kZDlmNzYzYmZjNzkvdGh1bWJuYWlscwahAGw1NjEwNTAwLmpwZWcZATmBY0dFVFhAA-fnSf8t7fNj8Y1Wio1d_OJaIh6TAWYhdNC1ziuYJyTeU_X4AAkdaG2_eqG1hW4aoKx0HmLfbyRV8T4huSBFoQ"
-      },
-      {
-        "id": "01a23a7f-8770-7b2a-ab0b-0cfc5726860e",
-        "title": "もんじょりが議員に見つかり終了！？ぺにーの件であの配信者が…kimonoさんのとこに俺の暴露！？",
-        "date": "2026-12-03",
-        "duration": "5:01:48",
-        "category": "Just Chatting",
-        "url": "https://kick.com/pokekamen/videos/01a23a7f-8770-7b2a-ab0b-0cfc5726860e",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a23a7f-8770-7b2a-ab0b-0cfc5726860e/thumbnails/9054000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaaxFNIRkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyM2E3Zi04NzcwLTdiMmEtYWIwYi0wY2ZjNTcyNjg2MGUvdGh1bWJuYWlscwahAGw5MDU0MDAwLmpwZWcZATmBY0dFVFhAD2PVvz74P1MFoIwL2QigyDcqwj0KVZnU43_Xku2QGQT6ThnM7nxq3XVN7eFEksCxeaISaGHGUFniEnJSZRs4Yg"
       }
     ],
     "status_ok": true
@@ -88,7 +88,7 @@
   "x": {
     "handle": "@GC5R5OGIKgV0yvz",
     "name": "ポケカメン@配信者",
-    "followers": 336306,
+    "followers": 336222,
     "avatar": "https://pbs.twimg.com/profile_images/1876946204531281920/KdaFTVsI_400x400.jpg",
     "banner": "./assets/poke_banner_x.jpg",
     "bio": "動画だして配信してる晒し系！サブ垢→【@8IcoEitHGybnh5V 】相談など暴露はDMまで！インスタでも相談乗ってます→ 【http://instagram.com/pokestgram 】ポケカメンインフォ垢→【@Pokekamen_info】\n\n配信してる場所\n・ツイキャス\n・kick\n・YouTube",
