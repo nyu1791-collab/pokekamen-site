@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-11 10:47:55 JST",
+  "fetched_at": "2026-12-12 02:13:08 JST",
   "kick": {
     "is_live": false,
     "title": "",
     "viewers": 0,
     "category": "",
     "thumbnail": "",
-    "followers": 59037,
+    "followers": 59027,
     "username": "pokekamen",
     "avatar": "https://files.kick.com/images/user/58262995/profile_image/conversion/7038312c-d6fd-4ad0-9fad-013412edf605-fullsize.webp",
     "bio": "相談事にのりそれを晒してる配信者！なんでも相談乗ります！",
     "url": "https://kick.com/pokekamen",
     "videos": [
+      {
+        "id": "01a263b4-72e0-7435-8cf1-f8cdb988c8f3",
+        "title": "逮捕された配信者が戻ってきた！？横山緑逮捕！？更にあの配信者の暴露も…！",
+        "date": "2026-12-11",
+        "duration": "4:01:58",
+        "category": "Just Chatting",
+        "url": "https://kick.com/pokekamen/videos/01a263b4-72e0-7435-8cf1-f8cdb988c8f3",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a263b4-72e0-7435-8cf1-f8cdb988c8f3/thumbnails/7259000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaaxvLohkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNjNiNC03MmUwLTc0MzUtOGNmMS1mOGNkYjk4OGM4ZjMvdGh1bWJuYWlscwahAGw3MjU5MDAwLmpwZWcZATmBY0dFVFhAZ617yrRkWs8zoJqOe3XNH1e42Zqzeyt5LcgyTOOVtjCOIgJXI5JWfq4kzIyRprFPSS1YERkrPfMy4dL60YFHDQ"
+      },
       {
         "id": "01a25e8c-1340-741a-b7e0-6cda02c3a1d9",
         "title": "逮捕された配信者が戻ってきた！？暗黒武術会について…更にあの配信者の暴露も…！",
@@ -29,15 +38,6 @@
         "category": "Just Chatting",
         "url": "https://kick.com/pokekamen/videos/01a2543b-b990-73a2-9861-420a0abdda0d",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a2543b-b990-73a2-9861-420a0abdda0d/thumbnails/7921500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaaxfa3xkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNTQzYi1iOTkwLTczYTItOTg2MS00MjBhMGFiZGRhMGQvdGh1bWJuYWlscwahAGw3OTIxNTAwLmpwZWcZATmBY0dFVFhAU05k9_PztGzm8zihsveiHppkIJsNwryuqvPkiupyAO2YBhmvT_JJlDl2Dzn9YGri7Pnf8EwCg1oQSf8TUHztvQ"
-      },
-      {
-        "id": "01a24f18-2c50-71b8-9a88-37f44e233761",
-        "title": "もんじょりがひろあきを戦わせる！？更に配信者同士で喧嘩！？まじでやばい事になってる！",
-        "date": "2026-12-07",
-        "duration": "4:12:56",
-        "category": "Just Chatting",
-        "url": "https://kick.com/pokekamen/videos/01a24f18-2c50-71b8-9a88-37f44e233761",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a24f18-2c50-71b8-9a88-37f44e233761/thumbnails/7588000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaaxaHexkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNGYxOC0yYzUwLTcxYjgtOWE4OC0zN2Y0NGUyMzM3NjEvdGh1bWJuYWlscwahAGw3NTg4MDAwLmpwZWcZATmBY0dFVFhArRdVFdiQTXernix93bdZkv4pHdwi4hQtgs_ITSTaljdwaaX5Jhzq5jyD5ves-skIVdtEYyGSTsnYSebAso876g"
       }
     ],
     "status_ok": true
@@ -56,6 +56,15 @@
     "url": "https://twitcasting.tv/gc5r5ogikgv0yvz",
     "movies": [
       {
+        "id": "843963097",
+        "title": "緊急",
+        "date": "2026-12-11 19:07",
+        "duration": "",
+        "views": 0,
+        "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/843963097",
+        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image157_1/d9/da/324ddad9-1.jpg"
+      },
+      {
         "id": "843922722",
         "title": "緊急",
         "date": "2026-12-10 19:05",
@@ -72,15 +81,6 @@
         "views": 0,
         "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/843775770",
         "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image159_1/1a/ff/324aff1a-1.jpg"
-      },
-      {
-        "id": "843737235",
-        "title": "緊急！",
-        "date": "2026-12-05 20:20",
-        "duration": "4:03:16",
-        "views": 0,
-        "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/843737235",
-        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image157_1/93/68/324a6893-1.jpg"
       }
     ],
     "status_ok": true
