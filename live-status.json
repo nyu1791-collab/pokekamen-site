@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-12 02:13:08 JST",
+  "fetched_at": "2026-12-12 17:48:40 JST",
   "kick": {
-    "is_live": false,
-    "title": "",
-    "viewers": 0,
-    "category": "",
+    "is_live": true,
+    "title": "だっすーさんの件で俺のとこにDMが！？更にもんじょりがやばい事に…！配信者不倫事件！",
+    "viewers": 4922,
+    "category": "Just Chatting",
     "thumbnail": "",
-    "followers": 59027,
+    "followers": 59032,
     "username": "pokekamen",
     "avatar": "https://files.kick.com/images/user/58262995/profile_image/conversion/7038312c-d6fd-4ad0-9fad-013412edf605-fullsize.webp",
     "bio": "相談事にのりそれを晒してる配信者！なんでも相談乗ります！",
@@ -99,6 +99,13 @@
     "channel_url": "https://www.youtube.com/@pokekamen15",
     "videos": [
       {
+        "id": "kceTmyMUSnc",
+        "title": "【虚偽】どうしても生活費が欲しいと懇願...しかし言動全てに謎が潜む怪しい相談者!?あなたはこの女性の嘘を見抜けますか？",
+        "published": "2026-12-12",
+        "url": "https://www.youtube.com/watch?v=kceTmyMUSnc",
+        "thumbnail": "https://i.ytimg.com/vi/kceTmyMUSnc/hqdefault.jpg"
+      },
+      {
         "id": "6BgKacErhWI",
         "title": "緊急報告",
         "published": "2026-12-06",
@@ -111,13 +118,6 @@
         "published": "2026-12-05",
         "url": "https://www.youtube.com/watch?v=5agdRyY9tUc",
         "thumbnail": "https://i.ytimg.com/vi/5agdRyY9tUc/hqdefault.jpg"
-      },
-      {
-        "id": "LApwWS5_-Cw",
-        "title": "【緊急】元教師から●被害を受けた女性から相談が...弁護士そして警察も動きとんでもない事に。",
-        "published": "2026-11-28",
-        "url": "https://www.youtube.com/watch?v=LApwWS5_-Cw",
-        "thumbnail": "https://i.ytimg.com/vi/LApwWS5_-Cw/hqdefault.jpg"
       }
     ],
     "status_ok": true
