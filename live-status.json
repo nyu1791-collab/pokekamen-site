@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-14 13:54:26 JST",
+  "fetched_at": "2026-12-15 07:02:50 JST",
   "kick": {
     "is_live": false,
     "title": "",
     "viewers": 0,
     "category": "",
     "thumbnail": "",
-    "followers": 59048,
+    "followers": 59071,
     "username": "pokekamen",
     "avatar": "https://files.kick.com/images/user/58262995/profile_image/conversion/7038312c-d6fd-4ad0-9fad-013412edf605-fullsize.webp",
     "bio": "相談事にのりそれを晒してる配信者！なんでも相談乗ります！",
     "url": "https://kick.com/pokekamen",
     "videos": [
+      {
+        "id": "01a27323-9ee0-7aa7-9361-61946b4cd2d0",
+        "title": "kick公式にでます！カシンが逮捕される！？配信者が迷惑行為！ノックさん結婚！",
+        "date": "2026-12-14",
+        "duration": "4:05:27",
+        "category": "Just Chatting",
+        "url": "https://kick.com/pokekamen/videos/01a27323-9ee0-7aa7-9361-61946b4cd2d0",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a27323-9ee0-7aa7-9361-61946b4cd2d0/thumbnails/7363500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaax-_8RkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNzMyMy05ZWUwLTdhYTctOTM2MS02MTk0NmI0Y2QyZDAvdGh1bWJuYWlscwahAGw3MzYzNTAwLmpwZWcZATmBY0dFVFhAEfefcLzMFDKO5MuBAyitU_3mwxBIzGEld-PWSa6AcNIIt1drzP-iB00IqhNEV7hE4lQAaftMuxozTP6E_NjuJA"
+      },
       {
         "id": "01a26e10-d2b0-7782-81a7-3d785cfe2748",
         "title": "配信者が財布を無くしてえぐい事に…！kick終了！？横山緑が海外でえぐい事に…！",
@@ -29,15 +38,6 @@
         "category": "Just Chatting",
         "url": "https://kick.com/pokekamen/videos/01a26d91-bf70-7c57-9b8f-3c238262df62",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a26d91-bf70-7c57-9b8f-3c238262df62/thumbnails/4154000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaax45khkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNmQ5MS1iZjcwLTdjNTctOWI4Zi0zYzIzODI2MmRmNjIvdGh1bWJuYWlscwahAGw0MTU0MDAwLmpwZWcZATmBY0dFVFhAaBYjqJqlnEM8BHrJkaqKEF-Rv_DpVMNS4s1ZGmVuTJX22SJ0Lydn7eee11XczvPDlGtRnElLlvG47hc7JHKTvw"
-      },
-      {
-        "id": "01a268fa-2268-71a4-aef2-57fbc0f5df98",
-        "title": "だっすーさんの件で俺のとこにDMが！？更にもんじょりがやばい事に…！配信者不倫事件！",
-        "date": "2026-12-12",
-        "duration": "3:01:12",
-        "category": "Just Chatting",
-        "url": "https://kick.com/pokekamen/videos/01a268fa-2268-71a4-aef2-57fbc0f5df98",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a268fa-2268-71a4-aef2-57fbc0f5df98/thumbnails/5436000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaax0W6hkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNjhmYS0yMjY4LTcxYTQtYWVmMi01N2ZiYzBmNWRmOTgvdGh1bWJuYWlscwahAGw1NDM2MDAwLmpwZWcZATmBY0dFVFhAE9OdI7Cfr7s1Fw7cN2APbxjlICq76OiZUZBMIMUmwXRG9TM7tLZTZymbFd6nor0dB2SgG7n7TAIB_swKUPQlYA"
       }
     ],
     "status_ok": true
@@ -88,12 +88,12 @@
   "x": {
     "handle": "@GC5R5OGIKgV0yvz",
     "name": "ポケカメン@配信者",
-    "followers": 335656,
-    "avatar": "https://pbs.twimg.com/profile_images/1876946204531281920/KdaFTVsI_400x400.jpg",
+    "followers": 338091,
+    "avatar": "./assets/poke_avatar_x.jpg",
     "banner": "./assets/poke_banner_x.jpg",
-    "bio": "動画だして配信してる晒し系！サブ垢→【@8IcoEitHGybnh5V 】相談など暴露はDMまで！インスタでも相談乗ってます→ 【http://instagram.com/pokestgram 】ポケカメンインフォ垢→【@Pokekamen_info】\n\n配信してる場所\n・ツイキャス\n・kick\n・YouTube",
+    "bio": "動画だして配信してる晒し系！サブ垢→【@8IcoEitHGybnh5V】相談など暴露はDMまで！インスタでも相談乗ってます→【instagram.com/pokestgram】ポケカメンインフォ垢→【@Pokekamen_info】\n配信してる場所：ツイキャス・kick・YouTube",
     "url": "https://x.com/GC5R5OGIKgV0yvz",
-    "status_ok": true
+    "status_ok": false
   },
   "youtube": {
     "channel_url": "https://www.youtube.com/@pokekamen15",
