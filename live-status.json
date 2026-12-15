@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-15 07:02:50 JST",
+  "fetched_at": "2026-12-16 00:59:48 JST",
   "kick": {
     "is_live": false,
     "title": "",
     "viewers": 0,
     "category": "",
     "thumbnail": "",
-    "followers": 59071,
+    "followers": 59142,
     "username": "pokekamen",
     "avatar": "https://files.kick.com/images/user/58262995/profile_image/conversion/7038312c-d6fd-4ad0-9fad-013412edf605-fullsize.webp",
     "bio": "相談事にのりそれを晒してる配信者！なんでも相談乗ります！",
     "url": "https://kick.com/pokekamen",
     "videos": [
+      {
+        "id": "01a27743-9318-7e9f-b854-c6cd4a2b4820",
+        "title": "東京ついた！格付け選手権にでます！ついにさよなら！",
+        "date": "2026-12-15",
+        "duration": "4:15:46",
+        "category": "Just Chatting",
+        "url": "https://kick.com/pokekamen/videos/01a27743-9318-7e9f-b854-c6cd4a2b4820",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a27743-9318-7e9f-b854-c6cd4a2b4820/thumbnails/7673000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaayDQsxkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNzc0My05MzE4LTdlOWYtYjg1NC1jNmNkNGEyYjQ4MjAvdGh1bWJuYWlscwahAGw3NjczMDAwLmpwZWcZATmBY0dFVFhATMcE12ojThms1DDJY9D_JLGuVpbVQ5upzyqOff1bxwUpec2BxXAECwvWwBfnucgTmlDB7oeedwAOs1x_UHd51g"
+      },
       {
         "id": "01a27323-9ee0-7aa7-9361-61946b4cd2d0",
         "title": "kick公式にでます！カシンが逮捕される！？配信者が迷惑行為！ノックさん結婚！",
@@ -29,15 +38,6 @@
         "category": "Just Chatting",
         "url": "https://kick.com/pokekamen/videos/01a26e10-d2b0-7782-81a7-3d785cfe2748",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a26e10-d2b0-7782-81a7-3d785cfe2748/thumbnails/1669500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaax5G-RkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNmUxMC1kMmIwLTc3ODItODFhNy0zZDc4NWNmZTI3NDgvdGh1bWJuYWlscwahAGwxNjY5NTAwLmpwZWcZATmBY0dFVFhA7AYpmJ-Nfb7RL7bUde2X7hAtrqF-1WDQvDQfPx_r3L9mZVBC086j5n2uj8H7kjij7aRV8y5zp6fa0mumo74z4Q"
-      },
-      {
-        "id": "01a26d91-bf70-7c57-9b8f-3c238262df62",
-        "title": "配信者が財布を無くしてえぐい事に…！kick終了！？横山緑が海外でえぐい事に…！",
-        "date": "2026-12-13",
-        "duration": "2:18:31",
-        "category": "Just Chatting",
-        "url": "https://kick.com/pokekamen/videos/01a26d91-bf70-7c57-9b8f-3c238262df62",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a26d91-bf70-7c57-9b8f-3c238262df62/thumbnails/4154000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaax45khkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNmQ5MS1iZjcwLTdjNTctOWI4Zi0zYzIzODI2MmRmNjIvdGh1bWJuYWlscwahAGw0MTU0MDAwLmpwZWcZATmBY0dFVFhAaBYjqJqlnEM8BHrJkaqKEF-Rv_DpVMNS4s1ZGmVuTJX22SJ0Lydn7eee11XczvPDlGtRnElLlvG47hc7JHKTvw"
       }
     ],
     "status_ok": true
