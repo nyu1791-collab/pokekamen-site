@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-17 15:32:38 JST",
+  "fetched_at": "2026-12-17 22:43:47 JST",
   "kick": {
-    "is_live": true,
-    "title": "二ファエルVSぷぅさん！？坂口杏里がやばい！？TJさんガチギレ！？kick公式お疲れ様でした！",
-    "viewers": 2007,
-    "category": "Just Chatting",
+    "is_live": false,
+    "title": "",
+    "viewers": 0,
+    "category": "",
     "thumbnail": "",
-    "followers": 59271,
+    "followers": 59279,
     "username": "pokekamen",
     "avatar": "https://files.kick.com/images/user/58262995/profile_image/conversion/7038312c-d6fd-4ad0-9fad-013412edf605-fullsize.webp",
     "bio": "相談事にのりそれを晒してる配信者！なんでも相談乗ります！",
     "url": "https://kick.com/pokekamen",
     "videos": [
+      {
+        "id": "01a282a1-97f0-752b-87b4-8ab702401fb3",
+        "title": "二ファエルVSぷぅさん！？坂口杏里がやばい！？TJさんガチギレ！？kick公式お疲れ様でした！",
+        "date": "2026-12-17",
+        "duration": "2:50:20",
+        "category": "Just Chatting",
+        "url": "https://kick.com/pokekamen/videos/01a282a1-97f0-752b-87b4-8ab702401fb3",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a282a1-97f0-752b-87b4-8ab702401fb3/thumbnails/5110000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaayOlnxkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyODJhMS05N2YwLTc1MmItODdiNC04YWI3MDI0MDFmYjMvdGh1bWJuYWlscwahAGw1MTEwMDAwLmpwZWcZATmBY0dFVFhAUZd4qvxf8IFFlLYEXrgecIu4n1lKeX4KowWShiKzbKTauu2QopY7wYJVO2kwZ55tjPgeQFGWJyD3gwUlw8pPWQ"
+      },
       {
         "id": "01a27d0d-10d0-771f-a305-caadf4492939",
         "title": "ユキちゃんねむここまちと飯！元メンバーが荒れてる…格付けチェックお疲れ様でした！",
@@ -29,32 +38,32 @@
         "category": "Just Chatting",
         "url": "https://kick.com/pokekamen/videos/01a27743-9318-7e9f-b854-c6cd4a2b4820",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a27743-9318-7e9f-b854-c6cd4a2b4820/thumbnails/7673000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaayDQsxkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNzc0My05MzE4LTdlOWYtYjg1NC1jNmNkNGEyYjQ4MjAvdGh1bWJuYWlscwahAGw3NjczMDAwLmpwZWcZATmBY0dFVFhATMcE12ojThms1DDJY9D_JLGuVpbVQ5upzyqOff1bxwUpec2BxXAECwvWwBfnucgTmlDB7oeedwAOs1x_UHd51g"
-      },
-      {
-        "id": "01a27323-9ee0-7aa7-9361-61946b4cd2d0",
-        "title": "kick公式にでます！カシンが逮捕される！？配信者が迷惑行為！ノックさん結婚！",
-        "date": "2026-12-14",
-        "duration": "4:05:27",
-        "category": "Just Chatting",
-        "url": "https://kick.com/pokekamen/videos/01a27323-9ee0-7aa7-9361-61946b4cd2d0",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a27323-9ee0-7aa7-9361-61946b4cd2d0/thumbnails/7363500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaax-_8RkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNzMyMy05ZWUwLTdhYTctOTM2MS02MTk0NmI0Y2QyZDAvdGh1bWJuYWlscwahAGw3MzYzNTAwLmpwZWcZATmBY0dFVFhAEfefcLzMFDKO5MuBAyitU_3mwxBIzGEld-PWSa6AcNIIt1drzP-iB00IqhNEV7hE4lQAaftMuxozTP6E_NjuJA"
       }
     ],
     "status_ok": true
   },
   "twitcasting": {
-    "is_live": false,
-    "title": "",
+    "is_live": true,
+    "title": "ポケカメン@配信者",
     "viewers": 0,
-    "thumbnail": "",
+    "thumbnail": "https://imagegw02.twitcasting.tv/image3s/img-twitcasting.s3-us-west-1.amazonaws.com/99/b7/677f98e98ecde_64.jpg",
     "supporters": "269.0k",
     "level": 80,
     "name": "ポケカメン@配信者",
     "screen_id": "@GC5R5OGIKgV0yvz",
     "avatar": "https://imagegw02.twitcasting.tv/image3s/img-twitcasting.s3-us-west-1.amazonaws.com/99/b7/677f98e98ecde_64.jpg",
     "bio": "YouTube/ツイキャスで動画だして配信してる晒し系歌い手です！！サブ垢→【@8IcoEitHGybnh5V 】インスタグラム→ 【t.co/TynZhRntlP 】ちょこらび🍫🐰【@_Chofficial】DMで炎上や害悪のやばい情報募集してます！",
-    "url": "https://twitcasting.tv/gc5r5ogikgv0yvz",
+    "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/844183333",
     "movies": [
+      {
+        "id": "844183333",
+        "title": "助けて",
+        "date": "2026-12-17 18:03",
+        "duration": "",
+        "views": 0,
+        "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/844183333",
+        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image157_1/25/37/32513725-1.jpg"
+      },
       {
         "id": "843963097",
         "title": "緊急",
@@ -72,15 +81,6 @@
         "views": 0,
         "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/843922722",
         "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image158_1/22/3d/324d3d22-1.jpg"
-      },
-      {
-        "id": "843775770",
-        "title": "緊急",
-        "date": "2026-12-06 20:05",
-        "duration": "1:14:29",
-        "views": 0,
-        "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/843775770",
-        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image159_1/1a/ff/324aff1a-1.jpg"
       }
     ],
     "status_ok": true
@@ -99,27 +99,27 @@
     "channel_url": "https://www.youtube.com/@pokekamen15",
     "videos": [
       {
-        "id": "LGNH6C2m7r0",
-        "title": "【総集編】歌い手界隈で起きたヤバすぎる炎上まとめ...この動画が消される前に絶対に見てください。",
-        "published": "2026-11-12",
-        "url": "https://www.youtube.com/watch?v=LGNH6C2m7r0",
-        "thumbnail": "https://i.ytimg.com/vi/LGNH6C2m7r0/hqdefault.jpg"
+        "id": "dZf8cwzSE_U",
+        "title": "【”嘘”】息子の入学費用を支援して欲しいと相談に来た母親...隠していた⚫︎⚫︎が発覚しとんでもない事に。",
+        "published": "2026-12-13",
+        "url": "https://www.youtube.com/watch?v=dZf8cwzSE_U",
+        "thumbnail": "https://i.ytimg.com/vi/dZf8cwzSE_U/hqdefault.jpg"
       },
       {
-        "id": "W-0k1c87jMw",
-        "title": "【総集編】嘘を吐き中⚫︎費用を支援希望するクズを晒します...更にホストの家から違法⚫︎物が見つかり警察沙汰になりとんでもない事が起きた。",
-        "published": "2026-11-03",
-        "url": "https://www.youtube.com/watch?v=W-0k1c87jMw",
-        "thumbnail": "https://i.ytimg.com/vi/W-0k1c87jMw/hqdefault.jpg"
+        "id": "kceTmyMUSnc",
+        "title": "【虚偽】どうしても生活費が欲しいと懇願...しかし言動全てに謎が潜む怪しい相談者!?あなたはこの女性の嘘を見抜けますか？",
+        "published": "2026-12-12",
+        "url": "https://www.youtube.com/watch?v=kceTmyMUSnc",
+        "thumbnail": "https://i.ytimg.com/vi/kceTmyMUSnc/hqdefault.jpg"
       },
       {
-        "id": "EhF_J1Wn20M",
-        "title": "【注意喚起】これから動物を飼おうとしてる方はこの動画を見てください...そしてこの動画を拡散してください。",
-        "published": "2026-10-25",
-        "url": "https://www.youtube.com/watch?v=EhF_J1Wn20M",
-        "thumbnail": "https://i.ytimg.com/vi/EhF_J1Wn20M/hqdefault.jpg"
+        "id": "6BgKacErhWI",
+        "title": "緊急報告",
+        "published": "2026-12-06",
+        "url": "https://www.youtube.com/watch?v=6BgKacErhWI",
+        "thumbnail": "https://i.ytimg.com/vi/6BgKacErhWI/hqdefault.jpg"
       }
     ],
-    "status_ok": false
+    "status_ok": true
   }
 }
