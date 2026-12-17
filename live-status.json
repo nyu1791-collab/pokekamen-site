@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-17 22:43:47 JST",
+  "fetched_at": "2026-12-18 03:41:31 JST",
   "kick": {
     "is_live": false,
     "title": "",
     "viewers": 0,
     "category": "",
     "thumbnail": "",
-    "followers": 59279,
+    "followers": 59275,
     "username": "pokekamen",
     "avatar": "https://files.kick.com/images/user/58262995/profile_image/conversion/7038312c-d6fd-4ad0-9fad-013412edf605-fullsize.webp",
     "bio": "相談事にのりそれを晒してる配信者！なんでも相談乗ります！",
@@ -43,23 +43,23 @@
     "status_ok": true
   },
   "twitcasting": {
-    "is_live": true,
-    "title": "ポケカメン@配信者",
+    "is_live": false,
+    "title": "",
     "viewers": 0,
-    "thumbnail": "https://imagegw02.twitcasting.tv/image3s/img-twitcasting.s3-us-west-1.amazonaws.com/99/b7/677f98e98ecde_64.jpg",
+    "thumbnail": "",
     "supporters": "269.0k",
     "level": 80,
     "name": "ポケカメン@配信者",
     "screen_id": "@GC5R5OGIKgV0yvz",
     "avatar": "https://imagegw02.twitcasting.tv/image3s/img-twitcasting.s3-us-west-1.amazonaws.com/99/b7/677f98e98ecde_64.jpg",
     "bio": "YouTube/ツイキャスで動画だして配信してる晒し系歌い手です！！サブ垢→【@8IcoEitHGybnh5V 】インスタグラム→ 【t.co/TynZhRntlP 】ちょこらび🍫🐰【@_Chofficial】DMで炎上や害悪のやばい情報募集してます！",
-    "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/844183333",
+    "url": "https://twitcasting.tv/gc5r5ogikgv0yvz",
     "movies": [
       {
         "id": "844183333",
-        "title": "助けて",
+        "title": "緊急",
         "date": "2026-12-17 18:03",
-        "duration": "",
+        "duration": "5:19:45",
         "views": 0,
         "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/844183333",
         "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image157_1/25/37/32513725-1.jpg"
@@ -68,7 +68,7 @@
         "id": "843963097",
         "title": "緊急",
         "date": "2026-12-11 19:07",
-        "duration": "",
+        "duration": "1:13:43",
         "views": 0,
         "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/843963097",
         "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image157_1/d9/da/324ddad9-1.jpg"
