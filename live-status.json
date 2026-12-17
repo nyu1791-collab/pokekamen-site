@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-17 09:31:51 JST",
+  "fetched_at": "2026-12-17 15:32:38 JST",
   "kick": {
-    "is_live": false,
-    "title": "",
-    "viewers": 0,
-    "category": "",
+    "is_live": true,
+    "title": "二ファエルVSぷぅさん！？坂口杏里がやばい！？TJさんガチギレ！？kick公式お疲れ様でした！",
+    "viewers": 2007,
+    "category": "Just Chatting",
     "thumbnail": "",
     "followers": 59271,
     "username": "pokekamen",
@@ -99,27 +99,27 @@
     "channel_url": "https://www.youtube.com/@pokekamen15",
     "videos": [
       {
-        "id": "dZf8cwzSE_U",
-        "title": "【”嘘”】息子の入学費用を支援して欲しいと相談に来た母親...隠していた⚫︎⚫︎が発覚しとんでもない事に。",
-        "published": "2026-12-13",
-        "url": "https://www.youtube.com/watch?v=dZf8cwzSE_U",
-        "thumbnail": "https://i.ytimg.com/vi/dZf8cwzSE_U/hqdefault.jpg"
+        "id": "LGNH6C2m7r0",
+        "title": "【総集編】歌い手界隈で起きたヤバすぎる炎上まとめ...この動画が消される前に絶対に見てください。",
+        "published": "2026-11-12",
+        "url": "https://www.youtube.com/watch?v=LGNH6C2m7r0",
+        "thumbnail": "https://i.ytimg.com/vi/LGNH6C2m7r0/hqdefault.jpg"
       },
       {
-        "id": "kceTmyMUSnc",
-        "title": "【虚偽】どうしても生活費が欲しいと懇願...しかし言動全てに謎が潜む怪しい相談者!?あなたはこの女性の嘘を見抜けますか？",
-        "published": "2026-12-12",
-        "url": "https://www.youtube.com/watch?v=kceTmyMUSnc",
-        "thumbnail": "https://i.ytimg.com/vi/kceTmyMUSnc/hqdefault.jpg"
+        "id": "W-0k1c87jMw",
+        "title": "【総集編】嘘を吐き中⚫︎費用を支援希望するクズを晒します...更にホストの家から違法⚫︎物が見つかり警察沙汰になりとんでもない事が起きた。",
+        "published": "2026-11-03",
+        "url": "https://www.youtube.com/watch?v=W-0k1c87jMw",
+        "thumbnail": "https://i.ytimg.com/vi/W-0k1c87jMw/hqdefault.jpg"
       },
       {
-        "id": "6BgKacErhWI",
-        "title": "緊急報告",
-        "published": "2026-12-06",
-        "url": "https://www.youtube.com/watch?v=6BgKacErhWI",
-        "thumbnail": "https://i.ytimg.com/vi/6BgKacErhWI/hqdefault.jpg"
+        "id": "EhF_J1Wn20M",
+        "title": "【注意喚起】これから動物を飼おうとしてる方はこの動画を見てください...そしてこの動画を拡散してください。",
+        "published": "2026-10-25",
+        "url": "https://www.youtube.com/watch?v=EhF_J1Wn20M",
+        "thumbnail": "https://i.ytimg.com/vi/EhF_J1Wn20M/hqdefault.jpg"
       }
     ],
-    "status_ok": true
+    "status_ok": false
   }
 }
