@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-18 16:21:20 JST",
+  "fetched_at": "2026-12-18 23:11:58 JST",
   "kick": {
-    "is_live": true,
-    "title": "二ファエルとぷぅさんまた揉める！？マティやらかし！？配信者賭博事件！あの配信者の暴露も！",
-    "viewers": 4629,
-    "category": "Just Chatting",
+    "is_live": false,
+    "title": "",
+    "viewers": 0,
+    "category": "",
     "thumbnail": "",
-    "followers": 59280,
+    "followers": 59286,
     "username": "pokekamen",
     "avatar": "https://files.kick.com/images/user/58262995/profile_image/conversion/7038312c-d6fd-4ad0-9fad-013412edf605-fullsize.webp",
     "bio": "相談事にのりそれを晒してる配信者！なんでも相談乗ります！",
     "url": "https://kick.com/pokekamen",
     "videos": [
+      {
+        "id": "01a287bd-16b0-74d3-96d3-9de296aeb481",
+        "title": "二ファエルとぷぅさんまた揉める！？マティやらかし！？配信者賭博事件！あの配信者の暴露も！",
+        "date": "2026-12-18",
+        "duration": "3:44:33",
+        "category": "Just Chatting",
+        "url": "https://kick.com/pokekamen/videos/01a287bd-16b0-74d3-96d3-9de296aeb481",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a287bd-16b0-74d3-96d3-9de296aeb481/thumbnails/6736500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaayUBCxkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyODdiZC0xNmIwLTc0ZDMtOTZkMy05ZGUyOTZhZWI0ODEvdGh1bWJuYWlscwahAGw2NzM2NTAwLmpwZWcZATmBY0dFVFhAgQclI3gws_qsUDQkDk3YjxsZc-N11vYhM5lsiKHipvONYpcRSruN7uKAs43zDEc8IWRvOUXgvG37eIpK0bWjkg"
+      },
       {
         "id": "01a282a1-97f0-752b-87b4-8ab702401fb3",
         "title": "二ファエルVSぷぅさん！？坂口杏里がやばい！？TJさんガチギレ！？kick公式お疲れ様でした！",
@@ -29,15 +38,6 @@
         "category": "Just Chatting",
         "url": "https://kick.com/pokekamen/videos/01a27d0d-10d0-771f-a305-caadf4492939",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a27d0d-10d0-771f-a305-caadf4492939/thumbnails/7927000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaayJN9BkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyN2QwZC0xMGQwLTc3MWYtYTMwNS1jYWFkZjQ0OTI5MzkvdGh1bWJuYWlscwahAGw3OTI3MDAwLmpwZWcZATmBY0dFVFhAFU6NLmjN9LmJ7Xzb7PNFrgRUBOAtM7GMO0ldFSd5TlPTNHFWWfq0WTKBxoI2Y_vW5Kb_dlfS2czGYBOEqQ2ZRg"
-      },
-      {
-        "id": "01a27743-9318-7e9f-b854-c6cd4a2b4820",
-        "title": "東京ついた！格付け選手権にでます！ついにさよなら！",
-        "date": "2026-12-15",
-        "duration": "4:15:46",
-        "category": "Just Chatting",
-        "url": "https://kick.com/pokekamen/videos/01a27743-9318-7e9f-b854-c6cd4a2b4820",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a27743-9318-7e9f-b854-c6cd4a2b4820/thumbnails/7673000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaayDQsxkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNzc0My05MzE4LTdlOWYtYjg1NC1jNmNkNGEyYjQ4MjAvdGh1bWJuYWlscwahAGw3NjczMDAwLmpwZWcZATmBY0dFVFhATMcE12ojThms1DDJY9D_JLGuVpbVQ5upzyqOff1bxwUpec2BxXAECwvWwBfnucgTmlDB7oeedwAOs1x_UHd51g"
       }
     ],
     "status_ok": true
