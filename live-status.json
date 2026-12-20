@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-20 17:27:40 JST",
+  "fetched_at": "2026-12-20 23:46:15 JST",
   "kick": {
-    "is_live": true,
-    "title": "与沢翼がとんでもない事に！？ユキッカーズメンバーパパ活！？更にあの配信者の暴露も！",
-    "viewers": 3927,
-    "category": "Just Chatting",
+    "is_live": false,
+    "title": "",
+    "viewers": 0,
+    "category": "",
     "thumbnail": "",
-    "followers": 59289,
+    "followers": 59302,
     "username": "pokekamen",
     "avatar": "https://files.kick.com/images/user/58262995/profile_image/conversion/7038312c-d6fd-4ad0-9fad-013412edf605-fullsize.webp",
     "bio": "相談事にのりそれを晒してる配信者！なんでも相談乗ります！",
     "url": "https://kick.com/pokekamen",
     "videos": [
+      {
+        "id": "01a2920a-c8b0-70ec-83d3-25649f6cb23d",
+        "title": "与沢翼がとんでもない事に！？ユキッカーズメンバーパパ活！？更にあの配信者の暴露も！",
+        "date": "2026-12-20",
+        "duration": "4:04:28",
+        "category": "Just Chatting",
+        "url": "https://kick.com/pokekamen/videos/01a2920a-c8b0-70ec-83d3-25649f6cb23d",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a2920a-c8b0-70ec-83d3-25649f6cb23d/thumbnails/7334000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaayeo-BkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyOTIwYS1jOGIwLTcwZWMtODNkMy0yNTY0OWY2Y2IyM2QvdGh1bWJuYWlscwahAGw3MzM0MDAwLmpwZWcZATmBY0dFVFhAKl-jIOyEOmWLBHrDg62nzkAI541naoDPjZ5mLnJppE4wGhWpSVYyMEoZbI7OwcYQl0uGSc23zHoDJYtzvduEcQ"
+      },
       {
         "id": "01a28ce2-fd80-7f77-9f13-e50d51102cb7",
         "title": "TJさんの奥さんがやらかす！？ユキッカーズメンバーパパ活！？更にあの配信者の暴露も！",
@@ -29,32 +38,32 @@
         "category": "Just Chatting",
         "url": "https://kick.com/pokekamen/videos/01a287bd-16b0-74d3-96d3-9de296aeb481",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a287bd-16b0-74d3-96d3-9de296aeb481/thumbnails/6736500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaayUBCxkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyODdiZC0xNmIwLTc0ZDMtOTZkMy05ZGUyOTZhZWI0ODEvdGh1bWJuYWlscwahAGw2NzM2NTAwLmpwZWcZATmBY0dFVFhAgQclI3gws_qsUDQkDk3YjxsZc-N11vYhM5lsiKHipvONYpcRSruN7uKAs43zDEc8IWRvOUXgvG37eIpK0bWjkg"
-      },
-      {
-        "id": "01a282a1-97f0-752b-87b4-8ab702401fb3",
-        "title": "二ファエルVSぷぅさん！？坂口杏里がやばい！？TJさんガチギレ！？kick公式お疲れ様でした！",
-        "date": "2026-12-17",
-        "duration": "2:50:20",
-        "category": "Just Chatting",
-        "url": "https://kick.com/pokekamen/videos/01a282a1-97f0-752b-87b4-8ab702401fb3",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a282a1-97f0-752b-87b4-8ab702401fb3/thumbnails/5110000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaayOlnxkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyODJhMS05N2YwLTc1MmItODdiNC04YWI3MDI0MDFmYjMvdGh1bWJuYWlscwahAGw1MTEwMDAwLmpwZWcZATmBY0dFVFhAUZd4qvxf8IFFlLYEXrgecIu4n1lKeX4KowWShiKzbKTauu2QopY7wYJVO2kwZ55tjPgeQFGWJyD3gwUlw8pPWQ"
       }
     ],
     "status_ok": true
   },
   "twitcasting": {
-    "is_live": false,
-    "title": "",
+    "is_live": true,
+    "title": "ポケカメン@配信者",
     "viewers": 0,
-    "thumbnail": "",
+    "thumbnail": "https://imagegw02.twitcasting.tv/image3s/img-twitcasting.s3-us-west-1.amazonaws.com/99/b7/677f98e98ecde_64.jpg",
     "supporters": "269.0k",
     "level": 80,
     "name": "ポケカメン@配信者",
     "screen_id": "@GC5R5OGIKgV0yvz",
     "avatar": "https://imagegw02.twitcasting.tv/image3s/img-twitcasting.s3-us-west-1.amazonaws.com/99/b7/677f98e98ecde_64.jpg",
     "bio": "YouTube/ツイキャスで動画だして配信してる晒し系歌い手です！！サブ垢→【@8IcoEitHGybnh5V 】インスタグラム→ 【t.co/TynZhRntlP 】ちょこらび🍫🐰【@_Chofficial】DMで炎上や害悪のやばい情報募集してます！",
-    "url": "https://twitcasting.tv/gc5r5ogikgv0yvz",
+    "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/844301902",
     "movies": [
+      {
+        "id": "844301902",
+        "title": "助けて",
+        "date": "2026-12-20 19:06",
+        "duration": "",
+        "views": 0,
+        "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/844301902",
+        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image158_1/4e/06/3253064e-1.jpg"
+      },
       {
         "id": "844261801",
         "title": "緊急",
@@ -72,15 +81,6 @@
         "views": 0,
         "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/844183333",
         "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image157_1/25/37/32513725-1.jpg"
-      },
-      {
-        "id": "843963097",
-        "title": "緊急",
-        "date": "2026-12-11 19:07",
-        "duration": "1:13:43",
-        "views": 0,
-        "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/843963097",
-        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image157_1/d9/da/324ddad9-1.jpg"
       }
     ],
     "status_ok": true
@@ -88,16 +88,23 @@
   "x": {
     "handle": "@GC5R5OGIKgV0yvz",
     "name": "ポケカメン@配信者",
-    "followers": 338091,
-    "avatar": "./assets/poke_avatar_x.jpg",
+    "followers": 335108,
+    "avatar": "https://pbs.twimg.com/profile_images/1876946204531281920/KdaFTVsI_400x400.jpg",
     "banner": "./assets/poke_banner_x.jpg",
-    "bio": "動画だして配信してる晒し系！サブ垢→【@8IcoEitHGybnh5V】相談など暴露はDMまで！インスタでも相談乗ってます→【instagram.com/pokestgram】ポケカメンインフォ垢→【@Pokekamen_info】\n配信してる場所：ツイキャス・kick・YouTube",
+    "bio": "動画だして配信してる晒し系！サブ垢→【@8IcoEitHGybnh5V 】相談など暴露はDMまで！インスタでも相談乗ってます→ 【http://instagram.com/pokestgram 】ポケカメンインフォ垢→【@Pokekamen_info】\n\n配信してる場所\n・ツイキャス\n・kick\n・YouTube",
     "url": "https://x.com/GC5R5OGIKgV0yvz",
-    "status_ok": false
+    "status_ok": true
   },
   "youtube": {
     "channel_url": "https://www.youtube.com/@pokekamen15",
     "videos": [
+      {
+        "id": "pDeBQxgSyC8",
+        "title": "【修羅場】友達に紹介された男に被害を受けた女性…まさかの裏切りに関係が完全崩壊⁉︎",
+        "published": "2026-12-20",
+        "url": "https://www.youtube.com/watch?v=pDeBQxgSyC8",
+        "thumbnail": "https://i.ytimg.com/vi/pDeBQxgSyC8/hqdefault.jpg"
+      },
       {
         "id": "vjGk5_9MKJs",
         "title": "【毒親】母親とその彼氏に障害年金を使い込まれる相談者...彼氏のとある発言でとんでもない展開に。",
@@ -111,13 +118,6 @@
         "published": "2026-12-13",
         "url": "https://www.youtube.com/watch?v=dZf8cwzSE_U",
         "thumbnail": "https://i.ytimg.com/vi/dZf8cwzSE_U/hqdefault.jpg"
-      },
-      {
-        "id": "kceTmyMUSnc",
-        "title": "【虚偽】どうしても生活費が欲しいと懇願...しかし言動全てに謎が潜む怪しい相談者!?あなたはこの女性の嘘を見抜けますか？",
-        "published": "2026-12-12",
-        "url": "https://www.youtube.com/watch?v=kceTmyMUSnc",
-        "thumbnail": "https://i.ytimg.com/vi/kceTmyMUSnc/hqdefault.jpg"
       }
     ],
     "status_ok": true
