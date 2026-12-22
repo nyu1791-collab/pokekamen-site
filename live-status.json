@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-22 13:12:46 JST",
+  "fetched_at": "2026-12-22 20:44:16 JST",
   "kick": {
-    "is_live": true,
-    "title": "女の家来た！！今日は紅白！有名配信者達の裏側に潜入！",
-    "viewers": 12195,
-    "category": "Just Chatting",
+    "is_live": false,
+    "title": "",
+    "viewers": 0,
+    "category": "",
     "thumbnail": "",
-    "followers": 59320,
+    "followers": 59350,
     "username": "pokekamen",
     "avatar": "https://files.kick.com/images/user/58262995/profile_image/conversion/7038312c-d6fd-4ad0-9fad-013412edf605-fullsize.webp",
     "bio": "相談事にのりそれを晒してる配信者！なんでも相談乗ります！",
     "url": "https://kick.com/pokekamen",
     "videos": [
+      {
+        "id": "01a29b29-3dc8-7be2-a237-7d4a9dc9d4f1",
+        "title": "女の家来た！！今日は紅白！有名配信者達の裏側に潜入！",
+        "date": "2026-12-22",
+        "duration": "4:37:00",
+        "category": "Just Chatting",
+        "url": "https://kick.com/pokekamen/videos/01a29b29-3dc8-7be2-a237-7d4a9dc9d4f1",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a29b29-3dc8-7be2-a237-7d4a9dc9d4f1/thumbnails/8310000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaayoGPRkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyOWIyOS0zZGM4LTdiZTItYTIzNy03ZDRhOWRjOWQ0ZjEvdGh1bWJuYWlscwahAGw4MzEwMDAwLmpwZWcZATmBY0dFVFhATqgeqIMj5oM_wv-a8rNIRzCEHV-z43iqJRW6YOlMg8vSi4fuia5EQPEtDxETkVsvvrhq_Y1nQ0rsjh9ofkpY3g"
+      },
       {
         "id": "01a29730-3280-7d25-bf5e-dfea4c24cc0e",
         "title": "与沢翼がとんでもない事に！？もんじょりハンドクリーム売れない！？やばい相談きて！明日は紅白！",
@@ -29,15 +38,6 @@
         "category": "Just Chatting",
         "url": "https://kick.com/pokekamen/videos/01a2920a-c8b0-70ec-83d3-25649f6cb23d",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a2920a-c8b0-70ec-83d3-25649f6cb23d/thumbnails/7334000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaayeo-BkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyOTIwYS1jOGIwLTcwZWMtODNkMy0yNTY0OWY2Y2IyM2QvdGh1bWJuYWlscwahAGw3MzM0MDAwLmpwZWcZATmBY0dFVFhAKl-jIOyEOmWLBHrDg62nzkAI541naoDPjZ5mLnJppE4wGhWpSVYyMEoZbI7OwcYQl0uGSc23zHoDJYtzvduEcQ"
-      },
-      {
-        "id": "01a28ce2-fd80-7f77-9f13-e50d51102cb7",
-        "title": "TJさんの奥さんがやらかす！？ユキッカーズメンバーパパ活！？更にあの配信者の暴露も！",
-        "date": "2026-12-19",
-        "duration": "4:01:29",
-        "category": "Just Chatting",
-        "url": "https://kick.com/pokekamen/videos/01a28ce2-fd80-7f77-9f13-e50d51102cb7",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a28ce2-fd80-7f77-9f13-e50d51102cb7/thumbnails/7244500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaayZWZhkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyOGNlMi1mZDgwLTdmNzctOWYxMy1lNTBkNTExMDJjYjcvdGh1bWJuYWlscwahAGw3MjQ0NTAwLmpwZWcZATmBY0dFVFhA5O2ZWeOVHjKCeb5Jl8z2Vk_xy128m3nEdbdF8kW-26d_zXtqFVp-6pqs3_fT9hAnTyOrIcFjQ7hzUc70h5LZvA"
       }
     ],
     "status_ok": true
@@ -99,27 +99,27 @@
     "channel_url": "https://www.youtube.com/@pokekamen15",
     "videos": [
       {
-        "id": "LGNH6C2m7r0",
-        "title": "【総集編】歌い手界隈で起きたヤバすぎる炎上まとめ...この動画が消される前に絶対に見てください。",
-        "published": "2026-11-12",
-        "url": "https://www.youtube.com/watch?v=LGNH6C2m7r0",
-        "thumbnail": "https://i.ytimg.com/vi/LGNH6C2m7r0/hqdefault.jpg"
+        "id": "pDeBQxgSyC8",
+        "title": "【修羅場】友達に紹介された男に被害を受けた女性…まさかの裏切りに関係が完全崩壊⁉︎",
+        "published": "2026-12-20",
+        "url": "https://www.youtube.com/watch?v=pDeBQxgSyC8",
+        "thumbnail": "https://i.ytimg.com/vi/pDeBQxgSyC8/hqdefault.jpg"
       },
       {
-        "id": "W-0k1c87jMw",
-        "title": "【総集編】嘘を吐き中⚫︎費用を支援希望するクズを晒します...更にホストの家から違法⚫︎物が見つかり警察沙汰になりとんでもない事が起きた。",
-        "published": "2026-11-03",
-        "url": "https://www.youtube.com/watch?v=W-0k1c87jMw",
-        "thumbnail": "https://i.ytimg.com/vi/W-0k1c87jMw/hqdefault.jpg"
+        "id": "vjGk5_9MKJs",
+        "title": "【毒親】母親とその彼氏に障害年金を使い込まれる相談者...彼氏のとある発言でとんでもない展開に。",
+        "published": "2026-12-19",
+        "url": "https://www.youtube.com/watch?v=vjGk5_9MKJs",
+        "thumbnail": "https://i.ytimg.com/vi/vjGk5_9MKJs/hqdefault.jpg"
       },
       {
-        "id": "EhF_J1Wn20M",
-        "title": "【注意喚起】これから動物を飼おうとしてる方はこの動画を見てください...そしてこの動画を拡散してください。",
-        "published": "2026-10-25",
-        "url": "https://www.youtube.com/watch?v=EhF_J1Wn20M",
-        "thumbnail": "https://i.ytimg.com/vi/EhF_J1Wn20M/hqdefault.jpg"
+        "id": "dZf8cwzSE_U",
+        "title": "【”嘘”】息子の入学費用を支援して欲しいと相談に来た母親...隠していた⚫︎⚫︎が発覚しとんでもない事に。",
+        "published": "2026-12-13",
+        "url": "https://www.youtube.com/watch?v=dZf8cwzSE_U",
+        "thumbnail": "https://i.ytimg.com/vi/dZf8cwzSE_U/hqdefault.jpg"
       }
     ],
-    "status_ok": false
+    "status_ok": true
   }
 }
