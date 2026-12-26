@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-26 16:40:25 JST",
+  "fetched_at": "2026-12-26 23:28:09 JST",
   "kick": {
     "is_live": false,
     "title": "",
     "viewers": 0,
     "category": "",
     "thumbnail": "",
-    "followers": 59450,
+    "followers": 59443,
     "username": "pokekamen",
     "avatar": "https://files.kick.com/images/user/58262995/profile_image/conversion/7038312c-d6fd-4ad0-9fad-013412edf605-fullsize.webp",
     "bio": "相談事にのりそれを晒してる配信者！なんでも相談乗ります！",
@@ -99,27 +99,27 @@
     "channel_url": "https://www.youtube.com/@pokekamen15",
     "videos": [
       {
-        "id": "LGNH6C2m7r0",
-        "title": "【総集編】歌い手界隈で起きたヤバすぎる炎上まとめ...この動画が消される前に絶対に見てください。",
-        "published": "2026-11-12",
-        "url": "https://www.youtube.com/watch?v=LGNH6C2m7r0",
-        "thumbnail": "https://i.ytimg.com/vi/LGNH6C2m7r0/hqdefault.jpg"
+        "id": "CAjmgvssLkM",
+        "title": "【多重債務】100万円を貸して欲しいと懇願する凸者...隠していた借金が全て暴かれとんでもない展開に...崩壊寸前の実態を全て晒します。",
+        "published": "2026-12-26",
+        "url": "https://www.youtube.com/watch?v=CAjmgvssLkM",
+        "thumbnail": "https://i.ytimg.com/vi/CAjmgvssLkM/hqdefault.jpg"
       },
       {
-        "id": "W-0k1c87jMw",
-        "title": "【総集編】嘘を吐き中⚫︎費用を支援希望するクズを晒します...更にホストの家から違法⚫︎物が見つかり警察沙汰になりとんでもない事が起きた。",
-        "published": "2026-11-03",
-        "url": "https://www.youtube.com/watch?v=W-0k1c87jMw",
-        "thumbnail": "https://i.ytimg.com/vi/W-0k1c87jMw/hqdefault.jpg"
+        "id": "pDeBQxgSyC8",
+        "title": "【修羅場】友達に紹介された男に被害を受けた女性…まさかの裏切りに関係が完全崩壊⁉︎",
+        "published": "2026-12-20",
+        "url": "https://www.youtube.com/watch?v=pDeBQxgSyC8",
+        "thumbnail": "https://i.ytimg.com/vi/pDeBQxgSyC8/hqdefault.jpg"
       },
       {
-        "id": "EhF_J1Wn20M",
-        "title": "【注意喚起】これから動物を飼おうとしてる方はこの動画を見てください...そしてこの動画を拡散してください。",
-        "published": "2026-10-25",
-        "url": "https://www.youtube.com/watch?v=EhF_J1Wn20M",
-        "thumbnail": "https://i.ytimg.com/vi/EhF_J1Wn20M/hqdefault.jpg"
+        "id": "vjGk5_9MKJs",
+        "title": "【毒親】母親とその彼氏に障害年金を使い込まれる相談者...彼氏のとある発言でとんでもない展開に。",
+        "published": "2026-12-19",
+        "url": "https://www.youtube.com/watch?v=vjGk5_9MKJs",
+        "thumbnail": "https://i.ytimg.com/vi/vjGk5_9MKJs/hqdefault.jpg"
       }
     ],
-    "status_ok": false
+    "status_ok": true
   }
 }
