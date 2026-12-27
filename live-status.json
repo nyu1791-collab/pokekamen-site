@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-27 17:40:38 JST",
+  "fetched_at": "2026-12-28 00:41:56 JST",
   "kick": {
-    "is_live": true,
-    "title": "【緊急】もんじょりの家に向かう！ハンドクリーム配るまで終われない！",
-    "viewers": 2549,
-    "category": "IRL",
+    "is_live": false,
+    "title": "",
+    "viewers": 0,
+    "category": "",
     "thumbnail": "",
-    "followers": 59573,
+    "followers": 59584,
     "username": "pokekamen",
     "avatar": "https://files.kick.com/images/user/58262995/profile_image/conversion/7038312c-d6fd-4ad0-9fad-013412edf605-fullsize.webp",
     "bio": "相談事にのりそれを晒してる配信者！なんでも相談乗ります！",
     "url": "https://kick.com/pokekamen",
     "videos": [
+      {
+        "id": "01a2b496-cf00-754d-bb6e-a7e88b1fb1fa",
+        "title": "【緊急】もんじょりの家に向かう！ハンドクリーム配るまで終われない！",
+        "date": "2026-12-27",
+        "duration": "10:13:41",
+        "category": "IRL",
+        "url": "https://kick.com/pokekamen/videos/01a2b496-cf00-754d-bb6e-a7e88b1fb1fa",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a2b496-cf00-754d-bb6e-a7e88b1fb1fa/thumbnails/18410500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaazDXlhkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyYjQ5Ni1jZjAwLTc1NGQtYmI2ZS1hN2U4OGIxZmIxZmEvdGh1bWJuYWlscwahAG0xODQxMDUwMC5qcGVnGQE5gWNHRVRYQNzBQozI1RkwILw9iEFNJ2Aow8D4RC6Ne_jOIH-kZqaO5whLJX0GOSTTEfabytvDkmaOOQGaw1r1jg7KlkiAcsY"
+      },
       {
         "id": "01a2ab46-1aa0-7923-8b02-f056ff8398de",
         "title": "【緊急】韓国のスラム街に向かう！まじやばい！",
@@ -29,15 +38,6 @@
         "category": "IRL",
         "url": "https://kick.com/pokekamen/videos/01a2a656-b8d8-731b-9568-71e3dbfc2cf1",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a2a656-b8d8-731b-9568-71e3dbfc2cf1/thumbnails/10068500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaayzwhBkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyYTY1Ni1iOGQ4LTczMWItOTU2OC03MWUzZGJmYzJjZjEvdGh1bWJuYWlscwahAG0xMDA2ODUwMC5qcGVnGQE5gWNHRVRYQO-HOkrWy6r8AoCJqQgQBKgRkxvEZW3NABXORBQULbKftX0TE5iVA1SC-1GTR31nrMhppgehjwqNp-ys-YJSdzo"
-      },
-      {
-        "id": "01a2a17c-c758-768f-b722-56d6e94c0987",
-        "title": "坂口杏里が暴走！？紅白お疲れ様でした！あの配信者の暴露も！？",
-        "date": "2026-12-23",
-        "duration": "3:04:03",
-        "category": "Just Chatting",
-        "url": "https://kick.com/pokekamen/videos/01a2a17c-c758-768f-b722-56d6e94c0987",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a2a17c-c758-768f-b722-56d6e94c0987/thumbnails/5521500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaayuPCBkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyYTE3Yy1jNzU4LTc2OGYtYjcyMi01NmQ2ZTk0YzA5ODcvdGh1bWJuYWlscwahAGw1NTIxNTAwLmpwZWcZATmBY0dFVFhAyPe6ePpG-cnGKlZdWhDiEktqvajXZZJPNFo1ooyLs-JO0sjsODzjd3yilaIUKrIiVkwM3AZ4BkxZ92t7JNtpzA"
       }
     ],
     "status_ok": true
@@ -99,6 +99,13 @@
     "channel_url": "https://www.youtube.com/@pokekamen15",
     "videos": [
       {
+        "id": "njAN7AseG7A",
+        "title": "【神回】\"身分証が何1つ無い\"相談者からの支援希望...元旦那から逃げた理由が\"壮絶\"なものだった...本人に実際に会いに行った結果衝撃の事実が発覚!?",
+        "published": "2026-12-27",
+        "url": "https://www.youtube.com/watch?v=njAN7AseG7A",
+        "thumbnail": "https://i.ytimg.com/vi/njAN7AseG7A/hqdefault.jpg"
+      },
+      {
         "id": "CAjmgvssLkM",
         "title": "【多重債務】100万円を貸して欲しいと懇願する凸者...隠していた借金が全て暴かれとんでもない展開に...崩壊寸前の実態を全て晒します。",
         "published": "2026-12-26",
@@ -111,13 +118,6 @@
         "published": "2026-12-20",
         "url": "https://www.youtube.com/watch?v=pDeBQxgSyC8",
         "thumbnail": "https://i.ytimg.com/vi/pDeBQxgSyC8/hqdefault.jpg"
-      },
-      {
-        "id": "vjGk5_9MKJs",
-        "title": "【毒親】母親とその彼氏に障害年金を使い込まれる相談者...彼氏のとある発言でとんでもない展開に。",
-        "published": "2026-12-19",
-        "url": "https://www.youtube.com/watch?v=vjGk5_9MKJs",
-        "thumbnail": "https://i.ytimg.com/vi/vjGk5_9MKJs/hqdefault.jpg"
       }
     ],
     "status_ok": true
