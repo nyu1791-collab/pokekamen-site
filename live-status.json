@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-29 14:00:08 JST",
+  "fetched_at": "2026-12-29 22:26:47 JST",
   "kick": {
     "is_live": false,
     "title": "",
     "viewers": 0,
     "category": "",
     "thumbnail": "",
-    "followers": 59601,
+    "followers": 59702,
     "username": "pokekamen",
     "avatar": "https://files.kick.com/images/user/58262995/profile_image/conversion/7038312c-d6fd-4ad0-9fad-013412edf605-fullsize.webp",
     "bio": "相談事にのりそれを晒してる配信者！なんでも相談乗ります！",
     "url": "https://kick.com/pokekamen",
     "videos": [
+      {
+        "id": "01a2c062-d400-762d-9c0f-7a04381ec9ba",
+        "title": "【緊急】昨日はすみませんでした…マティアスの件でえぐい事に…",
+        "date": "2026-12-29",
+        "duration": "6:09:40",
+        "category": "Just Chatting",
+        "url": "https://kick.com/pokekamen/videos/01a2c062-d400-762d-9c0f-7a04381ec9ba",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a2c062-d400-762d-9c0f-7a04381ec9ba/thumbnails/11090000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaazOjghkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyYzA2Mi1kNDAwLTc2MmQtOWMwZi03YTA0MzgxZWM5YmEvdGh1bWJuYWlscwahAG0xMTA5MDAwMC5qcGVnGQE5gWNHRVRYQG5cwXPhiV-aOiak_GSDIq-ae35T6Pq2cDzC7vuMTFfOTCzVkkwgKlR6iX2arViy3JBhUTOKO4bQjz0pg0VWEqk"
+      },
       {
         "id": "01a2bd67-eb50-7ba6-964b-64ba23b15b09",
         "title": "【緊急】緊急！まじで助けて！",
@@ -29,15 +38,6 @@
         "category": "Just Chatting",
         "url": "https://kick.com/pokekamen/videos/01a2bb3c-4d08-787d-aae2-8978daa0a884",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a2bb3c-4d08-787d-aae2-8978daa0a884/thumbnails/6377000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaazItJRkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyYmIzYy00ZDA4LTc4N2QtYWFlMi04OTc4ZGFhMGE4ODQvdGh1bWJuYWlscwahAGw2Mzc3MDAwLmpwZWcZATmBY0dFVFhA54CNSMqXAwtD1-C-pNrhaAR5bvn2kiQg9y8ldZlczfVk67uQtZMV41XORBwaOepw9fp7wZQWbJTmN-FhMA2SnA"
-      },
-      {
-        "id": "01a2b496-cf00-754d-bb6e-a7e88b1fb1fa",
-        "title": "【緊急】もんじょりの家に向かう！ハンドクリーム配るまで終われない！",
-        "date": "2026-12-27",
-        "duration": "10:13:41",
-        "category": "IRL",
-        "url": "https://kick.com/pokekamen/videos/01a2b496-cf00-754d-bb6e-a7e88b1fb1fa",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a2b496-cf00-754d-bb6e-a7e88b1fb1fa/thumbnails/18410500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaazDXlhkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyYjQ5Ni1jZjAwLTc1NGQtYmI2ZS1hN2U4OGIxZmIxZmEvdGh1bWJuYWlscwahAG0xODQxMDUwMC5qcGVnGQE5gWNHRVRYQNzBQozI1RkwILw9iEFNJ2Aow8D4RC6Ne_jOIH-kZqaO5whLJX0GOSTTEfabytvDkmaOOQGaw1r1jg7KlkiAcsY"
       }
     ],
     "status_ok": true
@@ -88,38 +88,38 @@
   "x": {
     "handle": "@GC5R5OGIKgV0yvz",
     "name": "ポケカメン@配信者",
-    "followers": 334379,
-    "avatar": "https://pbs.twimg.com/profile_images/1876946204531281920/KdaFTVsI_400x400.jpg",
+    "followers": 338091,
+    "avatar": "./assets/poke_avatar_x.jpg",
     "banner": "./assets/poke_banner_x.jpg",
-    "bio": "動画だして配信してる晒し系！サブ垢→【@8IcoEitHGybnh5V 】相談など暴露はDMまで！インスタでも相談乗ってます→ 【http://instagram.com/pokestgram 】ポケカメンインフォ垢→【@Pokekamen_info】\n\n配信してる場所\n・ツイキャス\n・kick\n・YouTube",
+    "bio": "動画だして配信してる晒し系！サブ垢→【@8IcoEitHGybnh5V】相談など暴露はDMまで！インスタでも相談乗ってます→【instagram.com/pokestgram】ポケカメンインフォ垢→【@Pokekamen_info】\n配信してる場所：ツイキャス・kick・YouTube",
     "url": "https://x.com/GC5R5OGIKgV0yvz",
-    "status_ok": true
+    "status_ok": false
   },
   "youtube": {
     "channel_url": "https://www.youtube.com/@pokekamen15",
     "videos": [
       {
-        "id": "LGNH6C2m7r0",
-        "title": "【総集編】歌い手界隈で起きたヤバすぎる炎上まとめ...この動画が消される前に絶対に見てください。",
-        "published": "2026-11-12",
-        "url": "https://www.youtube.com/watch?v=LGNH6C2m7r0",
-        "thumbnail": "https://i.ytimg.com/vi/LGNH6C2m7r0/hqdefault.jpg"
+        "id": "njAN7AseG7A",
+        "title": "【神回】\"身分証が何1つ無い\"相談者からの支援希望...元旦那から逃げた理由が\"壮絶\"なものだった...本人に実際に会いに行った結果衝撃の事実が発覚!?",
+        "published": "2026-12-27",
+        "url": "https://www.youtube.com/watch?v=njAN7AseG7A",
+        "thumbnail": "https://i.ytimg.com/vi/njAN7AseG7A/hqdefault.jpg"
       },
       {
-        "id": "W-0k1c87jMw",
-        "title": "【総集編】嘘を吐き中⚫︎費用を支援希望するクズを晒します...更にホストの家から違法⚫︎物が見つかり警察沙汰になりとんでもない事が起きた。",
-        "published": "2026-11-03",
-        "url": "https://www.youtube.com/watch?v=W-0k1c87jMw",
-        "thumbnail": "https://i.ytimg.com/vi/W-0k1c87jMw/hqdefault.jpg"
+        "id": "CAjmgvssLkM",
+        "title": "【多重債務】100万円を貸して欲しいと懇願する凸者...隠していた借金が全て暴かれとんでもない展開に...崩壊寸前の実態を全て晒します。",
+        "published": "2026-12-26",
+        "url": "https://www.youtube.com/watch?v=CAjmgvssLkM",
+        "thumbnail": "https://i.ytimg.com/vi/CAjmgvssLkM/hqdefault.jpg"
       },
       {
-        "id": "EhF_J1Wn20M",
-        "title": "【注意喚起】これから動物を飼おうとしてる方はこの動画を見てください...そしてこの動画を拡散してください。",
-        "published": "2026-10-25",
-        "url": "https://www.youtube.com/watch?v=EhF_J1Wn20M",
-        "thumbnail": "https://i.ytimg.com/vi/EhF_J1Wn20M/hqdefault.jpg"
+        "id": "pDeBQxgSyC8",
+        "title": "【修羅場】友達に紹介された男に被害を受けた女性…まさかの裏切りに関係が完全崩壊⁉︎",
+        "published": "2026-12-20",
+        "url": "https://www.youtube.com/watch?v=pDeBQxgSyC8",
+        "thumbnail": "https://i.ytimg.com/vi/pDeBQxgSyC8/hqdefault.jpg"
       }
     ],
-    "status_ok": false
+    "status_ok": true
   }
 }
