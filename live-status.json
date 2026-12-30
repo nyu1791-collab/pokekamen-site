@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-30 17:46:34 JST",
+  "fetched_at": "2026-12-31 01:38:57 JST",
   "kick": {
-    "is_live": true,
-    "title": "【緊急】昨日はすみませんでした…ガチでえぐい事に…助けて…",
-    "viewers": 5212,
-    "category": "Just Chatting",
+    "is_live": false,
+    "title": "",
+    "viewers": 0,
+    "category": "",
     "thumbnail": "",
-    "followers": 59688,
+    "followers": 59690,
     "username": "pokekamen",
     "avatar": "https://files.kick.com/images/user/58262995/profile_image/conversion/7038312c-d6fd-4ad0-9fad-013412edf605-fullsize.webp",
     "bio": "相談事にのりそれを晒してる配信者！なんでも相談乗ります！",
     "url": "https://kick.com/pokekamen",
     "videos": [
+      {
+        "id": "01a2c589-4388-72fd-9d64-7d789417e108",
+        "title": "【緊急】昨日はすみませんでした…ガチでえぐい事に…助けて…",
+        "date": "2026-12-30",
+        "duration": "4:02:36",
+        "category": "Just Chatting",
+        "url": "https://kick.com/pokekamen/videos/01a2c589-4388-72fd-9d64-7d789417e108",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a2c589-4388-72fd-9d64-7d789417e108/thumbnails/7278000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaazTXPhkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyYzU4OS00Mzg4LTcyZmQtOWQ2NC03ZDc4OTQxN2UxMDgvdGh1bWJuYWlscwahAGw3Mjc4MDAwLmpwZWcZATmBY0dFVFhAxZPWElftJAvKa-jUBSZUIHGiUPy4DUw1pIVYDcpEQfTyo-VyDA_QFtd_q0G6sEW6Q7DE-iRuUMiPDFEPFbVo6g"
+      },
       {
         "id": "01a2c062-d400-762d-9c0f-7a04381ec9ba",
         "title": "【緊急】昨日はすみませんでした…マティアスの件でえぐい事に…",
@@ -29,15 +38,6 @@
         "category": "Just Chatting",
         "url": "https://kick.com/pokekamen/videos/01a2bd67-eb50-7ba6-964b-64ba23b15b09",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a2bd67-eb50-7ba6-964b-64ba23b15b09/thumbnails/1853500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaazKYDxkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyYmQ2Ny1lYjUwLTdiYTYtOTY0Yi02NGJhMjNiMTViMDkvdGh1bWJuYWlscwahAGwxODUzNTAwLmpwZWcZATmBY0dFVFhAcBLRveOgLL7q6sB6KOKbHp2YVSg-V5H1xik4LKVVT5LrciTMo530Mi2w1q8spcVTRXvuU5y6P35ZqQvLd7wjGw"
-      },
-      {
-        "id": "01a2bb3c-4d08-787d-aae2-8978daa0a884",
-        "title": "【緊急】緊急！まじで助けて！",
-        "date": "2026-12-28",
-        "duration": "3:32:34",
-        "category": "Just Chatting",
-        "url": "https://kick.com/pokekamen/videos/01a2bb3c-4d08-787d-aae2-8978daa0a884",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a2bb3c-4d08-787d-aae2-8978daa0a884/thumbnails/6377000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaazItJRkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyYmIzYy00ZDA4LTc4N2QtYWFlMi04OTc4ZGFhMGE4ODQvdGh1bWJuYWlscwahAGw2Mzc3MDAwLmpwZWcZATmBY0dFVFhA54CNSMqXAwtD1-C-pNrhaAR5bvn2kiQg9y8ldZlczfVk67uQtZMV41XORBwaOepw9fp7wZQWbJTmN-FhMA2SnA"
       }
     ],
     "status_ok": true
@@ -56,6 +56,15 @@
     "url": "https://twitcasting.tv/gc5r5ogikgv0yvz",
     "movies": [
       {
+        "id": "844689022",
+        "title": "緊急",
+        "date": "2026-12-30 20:13",
+        "duration": "58:35",
+        "views": 0,
+        "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/844689022",
+        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image158_1/7e/ee/3258ee7e-1.jpg"
+      },
+      {
         "id": "844341288",
         "title": "緊急",
         "date": "2026-12-21 20:33",
@@ -72,15 +81,6 @@
         "views": 0,
         "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/844301902",
         "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image158_1/4e/06/3253064e-1.jpg"
-      },
-      {
-        "id": "844261801",
-        "title": "緊急",
-        "date": "2026-12-19 19:02",
-        "duration": "4:26:49",
-        "views": 0,
-        "url": "https://twitcasting.tv/gc5r5ogikgv0yvz/movie/844261801",
-        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image158_1/a9/69/325269a9-1.jpg"
       }
     ],
     "status_ok": true
@@ -88,12 +88,12 @@
   "x": {
     "handle": "@GC5R5OGIKgV0yvz",
     "name": "ポケカメン@配信者",
-    "followers": 334237,
-    "avatar": "https://pbs.twimg.com/profile_images/1876946204531281920/KdaFTVsI_400x400.jpg",
+    "followers": 338091,
+    "avatar": "./assets/poke_avatar_x.jpg",
     "banner": "./assets/poke_banner_x.jpg",
-    "bio": "動画だして配信してる晒し系！サブ垢→【@8IcoEitHGybnh5V 】相談など暴露はDMまで！インスタでも相談乗ってます→ 【http://instagram.com/pokestgram 】ポケカメンインフォ垢→【@Pokekamen_info】\n\n配信してる場所\n・ツイキャス\n・kick\n・YouTube",
+    "bio": "動画だして配信してる晒し系！サブ垢→【@8IcoEitHGybnh5V】相談など暴露はDMまで！インスタでも相談乗ってます→【instagram.com/pokestgram】ポケカメンインフォ垢→【@Pokekamen_info】\n配信してる場所：ツイキャス・kick・YouTube",
     "url": "https://x.com/GC5R5OGIKgV0yvz",
-    "status_ok": true
+    "status_ok": false
   },
   "youtube": {
     "channel_url": "https://www.youtube.com/@pokekamen15",
