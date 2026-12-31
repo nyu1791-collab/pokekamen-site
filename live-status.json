@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-31 11:59:54 JST",
+  "fetched_at": "2026-12-31 19:35:35 JST",
   "kick": {
     "is_live": false,
     "title": "",
     "viewers": 0,
     "category": "",
     "thumbnail": "",
-    "followers": 59691,
+    "followers": 59694,
     "username": "pokekamen",
     "avatar": "https://files.kick.com/images/user/58262995/profile_image/conversion/7038312c-d6fd-4ad0-9fad-013412edf605-fullsize.webp",
     "bio": "相談事にのりそれを晒してる配信者！なんでも相談乗ります！",
     "url": "https://kick.com/pokekamen",
     "videos": [
+      {
+        "id": "01a2cab1-9b58-7230-9459-2bb406fa03ac",
+        "title": "【緊急】今年最後の配信…今までの配信者の炎上振り返ります…",
+        "date": "2026-12-31",
+        "duration": "4:00:51",
+        "category": "Just Chatting",
+        "url": "https://kick.com/pokekamen/videos/01a2cab1-9b58-7230-9459-2bb406fa03ac",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a2cab1-9b58-7230-9459-2bb406fa03ac/thumbnails/7225500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaazYo2BkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyY2FiMS05YjU4LTcyMzAtOTQ1OS0yYmI0MDZmYTAzYWMvdGh1bWJuYWlscwahAGw3MjI1NTAwLmpwZWcZATmBY0dFVFhAzKx68a8-d5MLrT_kqvsg33jNGrKPQAai3jiKmczstFktRy3dlwi6nhSBdOGZf71-kJzzzilrMXwpcwtzJRbm_A"
+      },
       {
         "id": "01a2c589-4388-72fd-9d64-7d789417e108",
         "title": "【緊急】昨日はすみませんでした…ガチでえぐい事に…助けて…",
@@ -29,15 +38,6 @@
         "category": "Just Chatting",
         "url": "https://kick.com/pokekamen/videos/01a2c062-d400-762d-9c0f-7a04381ec9ba",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a2c062-d400-762d-9c0f-7a04381ec9ba/thumbnails/11090000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaazOjghkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyYzA2Mi1kNDAwLTc2MmQtOWMwZi03YTA0MzgxZWM5YmEvdGh1bWJuYWlscwahAG0xMTA5MDAwMC5qcGVnGQE5gWNHRVRYQG5cwXPhiV-aOiak_GSDIq-ae35T6Pq2cDzC7vuMTFfOTCzVkkwgKlR6iX2arViy3JBhUTOKO4bQjz0pg0VWEqk"
-      },
-      {
-        "id": "01a2bd67-eb50-7ba6-964b-64ba23b15b09",
-        "title": "【緊急】緊急！まじで助けて！",
-        "date": "2026-12-29",
-        "duration": "1:01:47",
-        "category": "Just Chatting",
-        "url": "https://kick.com/pokekamen/videos/01a2bd67-eb50-7ba6-964b-64ba23b15b09",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a2bd67-eb50-7ba6-964b-64ba23b15b09/thumbnails/1853500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaazKYDxkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyYmQ2Ny1lYjUwLTdiYTYtOTY0Yi02NGJhMjNiMTViMDkvdGh1bWJuYWlscwahAGwxODUzNTAwLmpwZWcZATmBY0dFVFhAcBLRveOgLL7q6sB6KOKbHp2YVSg-V5H1xik4LKVVT5LrciTMo530Mi2w1q8spcVTRXvuU5y6P35ZqQvLd7wjGw"
       }
     ],
     "status_ok": true
@@ -88,12 +88,12 @@
   "x": {
     "handle": "@GC5R5OGIKgV0yvz",
     "name": "ポケカメン@配信者",
-    "followers": 338091,
-    "avatar": "./assets/poke_avatar_x.jpg",
+    "followers": 334108,
+    "avatar": "https://pbs.twimg.com/profile_images/1876946204531281920/KdaFTVsI_400x400.jpg",
     "banner": "./assets/poke_banner_x.jpg",
-    "bio": "動画だして配信してる晒し系！サブ垢→【@8IcoEitHGybnh5V】相談など暴露はDMまで！インスタでも相談乗ってます→【instagram.com/pokestgram】ポケカメンインフォ垢→【@Pokekamen_info】\n配信してる場所：ツイキャス・kick・YouTube",
+    "bio": "動画だして配信してる晒し系！サブ垢→【@8IcoEitHGybnh5V 】相談など暴露はDMまで！インスタでも相談乗ってます→ 【http://instagram.com/pokestgram 】ポケカメンインフォ垢→【@Pokekamen_info】\n\n配信してる場所\n・ツイキャス\n・kick\n・YouTube",
     "url": "https://x.com/GC5R5OGIKgV0yvz",
-    "status_ok": false
+    "status_ok": true
   },
   "youtube": {
     "channel_url": "https://www.youtube.com/@pokekamen15",
