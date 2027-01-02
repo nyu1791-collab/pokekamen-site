@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2027-01-02 10:37:23 JST",
+  "fetched_at": "2027-01-02 17:30:13 JST",
   "kick": {
-    "is_live": false,
-    "title": "",
-    "viewers": 0,
-    "category": "",
+    "is_live": true,
+    "title": "【緊急】まじでふざけるな",
+    "viewers": 2792,
+    "category": "Just Chatting",
     "thumbnail": "",
-    "followers": 59711,
+    "followers": 59714,
     "username": "pokekamen",
     "avatar": "https://files.kick.com/images/user/58262995/profile_image/conversion/7038312c-d6fd-4ad0-9fad-013412edf605-fullsize.webp",
     "bio": "相談事にのりそれを晒してる配信者！なんでも相談乗ります！",
@@ -99,6 +99,13 @@
     "channel_url": "https://www.youtube.com/@pokekamen15",
     "videos": [
       {
+        "id": "Ov-jfs5IJUE",
+        "title": "【総集編】相談者大暴れの衝撃の神回3選...この動画が消される前に絶対に見ておいてください。",
+        "published": "2027-01-02",
+        "url": "https://www.youtube.com/watch?v=Ov-jfs5IJUE",
+        "thumbnail": "https://i.ytimg.com/vi/Ov-jfs5IJUE/hqdefault.jpg"
+      },
+      {
         "id": "njAN7AseG7A",
         "title": "【神回】\"身分証が何1つ無い\"相談者からの支援希望...元旦那から逃げた理由が\"壮絶\"なものだった...本人に実際に会いに行った結果衝撃の事実が発覚!?",
         "published": "2026-12-27",
@@ -111,13 +118,6 @@
         "published": "2026-12-26",
         "url": "https://www.youtube.com/watch?v=CAjmgvssLkM",
         "thumbnail": "https://i.ytimg.com/vi/CAjmgvssLkM/hqdefault.jpg"
-      },
-      {
-        "id": "pDeBQxgSyC8",
-        "title": "【修羅場】友達に紹介された男に被害を受けた女性…まさかの裏切りに関係が完全崩壊⁉︎",
-        "published": "2026-12-20",
-        "url": "https://www.youtube.com/watch?v=pDeBQxgSyC8",
-        "thumbnail": "https://i.ytimg.com/vi/pDeBQxgSyC8/hqdefault.jpg"
       }
     ],
     "status_ok": true
